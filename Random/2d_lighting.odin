@@ -1,12 +1,6 @@
 package lighting
 
-/*******************************************************************************************
-*
-*   2d lighting effect using ray casting 
-*   
-*   Created by Evan Martinez (@Nave55)
-*
-********************************************************************************************/
+// 2d lighting effect using ray casting 
 
 import "core:fmt"
 import "core:math"
